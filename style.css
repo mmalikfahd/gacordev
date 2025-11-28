@@ -1,0 +1,379 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary: #b6895b;
+    --bg: #010101;
+    --title-blue : #0071e3;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--bg);
+    color: #fff;
+    line-height: 1.6;
+    transition: background 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+span {
+    color: var(--primary);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* HEADER */
+.main-header {
+    background-color: rgba(1, 1, 1, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid #513c28;
+    z-index: 999;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.teks {
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: var(--primary); 
+}
+
+.main-nav .moon {
+    color: var(--bg);
+}
+
+/* HERO SECTION */
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     padding: 50px;
+     margin: 11rem 7% 3rem;
+}
+
+.hero-section h2 {
+    font-weight: 700;
+    font-size: 100px;
+    text-align: center;
+}
+
+.hero-section p {
+    color: var(--primary);
+    font-size: 18px;
+}
+
+/* ABOUT */
+.about,
+.contacts {
+    margin: 11rem 7% 3rem;
+}
+
+.about .container,
+.contacts .container {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.hero-teks h1,
+.projects h2,
+.skills h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.bold {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.hero-teks h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.hero-teks p {
+    max-width: 700px;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.about .container img {
+    width: 300px; 
+    height: 300px;
+    object-fit: cover;     
+    border-radius: 50%;    
+    margin-left: 50px;      
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.about .container .icons {
+    margin-top: 20px;
+    gap: 20px;
+    font-size: 24px;
+    display: flex;
+}
+
+.about .container .icons a {
+    color: #fff;
+    transition: color 0.3s;
+    cursor: pointer;   
+}
+
+.about .container .icons a:hover {
+    color: var(--primary);
+}
+
+.projects {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 11rem 7% 3rem;
+}
+
+.projects h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.project-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.card{
+    color: #fff;
+    box-shadow: 9px 7px 25px 2px rgba(2,2,2,0.46);
+    padding: 20px;
+    border-radius: 12px;
+    background: #111;
+    border: 1px solid #222;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(255,255,255,0.05);
+    border-color: var(--primary);
+}
+
+.card h2 {
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 10px;
+}
+
+.image{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.link-projects {
+    background-color: none;
+    border-radius: 15px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    color: var(--primary);
+}
+
+.link-projects:hover {
+    color: #b9691a ;
+}
+
+.contacts .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contacts .container p {
+    font-weight: 100;
+}
+
+.contacts .container h2 {
+    font-weight: 1000px;
+    font-size: 50px;
+    margin-bottom: 50px ;
+}
+
+.email {
+    background-color: var(--primary);
+    padding: 13.5px 20px;
+    border-radius: 30px;
+    transition: 0.2s;
+    cursor: pointer;
+     text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+   
+.email:hover {
+    background-color: #b9691a;
+     transform: translateY(-5px);
+}
+
+footer {
+    display: flex;
+    justify-content: center; 
+    background-color: #111;
+    padding: 30px;
+}
+
+footer p {
+    font-size: 15px;
+    font-weight: 100;
+}
+
+
+/* light */
+
+body.light {
+    background-color: #f5f6f7;
+    color: #1d1d1f;
+}
+
+body.light span {
+    color: var(--title-blue) ;
+}
+
+body.light a {
+    color: #000; 
+}
+
+body.light a:hover {
+    color: #0071e3;
+}
+
+body.light .main-header {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1 px solid #ddd;
+}
+
+body.light .main-header .main-nav a {
+    color: #1d1d1f;
+}
+
+body.light .main-header .main-nav a:hover {
+    color: var(--title-blue);
+}
+
+body.light .hero-section p {
+    color: #1d1d1f;
+}
+
+body.light main .about .container .icons a  {
+    color: #1d1d1f;
+}
+
+body.light main .about .container .icons a:hover {
+    color: var(--title-blue);
+}
+
+body.light .card,
+body.light .card1,
+body.light footer {
+    background-color: #fff;
+    color: #111;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+body.light .card:hover,
+body.light .card1:hover {
+    box-shadow: 3px 4px 11px 0px rgba(73,70,70,0.75);
+}
+
+body.light .email {
+    background-color: var(--title-blue);
+    color: #fff;
+}
+
+body.light .email:hover {
+    color: #fff;
+}
+
+
+body.light .about .container img {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.main-nav .sun {
+    color: #fff;
+}
+
+    #theme-toggle-checkbox {
+            display: none;
+        }
+
+        .theme-toggle-label {
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        /* Sun icon - default visible */
+        .theme-toggle-label .sun-icon {
+            display: inline;
+        }
+
+        /* Moon icon - hidden by default */
+        .theme-toggle-label .moon-icon {
+            display: none;
+        }
+
+        body.light .theme-toggle-label .sun-icon {
+                    display: none;
+                }        
+        body.light .theme-toggle-label .moon-icon {
+                    display: inline;
+                }
