@@ -11,38 +11,41 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
      <script src="https://unpkg.com/feather-icons"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="main-header">
-        <div class="container">
-            <h1 class="teks">My <span>Portofolio</span></h1>
-            
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contacts">Contact</a></li>
-                  
-            <input type="checkbox" id="theme-toggle-checkbox">
+   <header class="main-header">
+  <div class="container">
+    <h1 class="teks">My <span>Portofolio</span></h1>
 
-           
-            <label for="theme-toggle-checkbox" class="theme-toggle-label">
-                <i data-feather="sun" class="sun-icon"></i>
-                <i data-feather="moon" class="moon-icon"></i>
-            </label>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <button class="hamburger" id="hamburger">
+      <i data-feather="menu"></i>
+    </button>
+
+    <nav class="main-nav" id="nav-menu">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contacts">Contact</a></li>
+
+        <input type="checkbox" id="theme-toggle-checkbox">
+        <label for="theme-toggle-checkbox" class="theme-toggle-label">
+          <i data-feather="sun" class="sun-icon"></i>
+          <i data-feather="moon" class="moon-icon"></i>
+        </label>
+      </ul>
+    </nav>
+  </div>
+</header>
 
     <!-- HOME -->
     <section class="hero-section" id="home">
         <h2>Gacor<span>dev</span></h2>
-        <p>Students HSI BOARDING SCHOOL | Web Developer</p>
+        <p>Student || Web Developer</p>
     </section>
 
     <!-- ABOUT -->
@@ -68,9 +71,40 @@
                  </div>
 
             </div>
-            <img src="img/sementara.jpg" alt="Foto profilku">
+            <img src="img/20251207_174331.jpg" alt="Foto profilku">
+             </div>
+        
+        <div class="skills">
+        <h2 style="text-align: center;">My <span>Skills</span></h2>
+        <div class="skills-grid">
+
+        <div class="skills-card">
+           <i class="fa-solid fa-code"></i>
+            <h3>Frontend Development</h3>
+            <p>React, HTML5, CSS3, JavaScript</p>
         </div>
-     </section>
+
+        <div class="skills-card">
+           <i class="fa-solid fa-paintbrush"></i>
+            <h3>UI UX Design</h3>
+            <p>Figma, Canva, Adobe (insyaAllah)</p>
+        </div>
+
+        <div class="skills-card">
+              <i class="fa-solid fa-film"></i>
+            <h3>Video Editor</h3>
+            <p>Capcut, Premiere Pro</p>
+        </div>
+
+        <div class="skills-card">
+             <i class="fa-solid fa-language"></i>
+            <h3>Languages</h3>
+            <p>English, Arabic, Indonesian</p>
+        </div>
+        </div>
+        </div>
+       
+    </section>
    
 
     <!-- project -->
@@ -82,7 +116,6 @@
         <div class="project-list" id="project-list">
             
         </div>
-        <div class="project-list2" id="project-list2"></div>
 
     </section>
 

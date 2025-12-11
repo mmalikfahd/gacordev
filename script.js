@@ -6,21 +6,21 @@ const project = [
         description:"Aplikasi web interaktif untuk menghitung zakat emas secara cepat dan akurat. Dilengkapi dengan fitur riwayat perhitungan yang tersimpan menggunakan localStorage.",
         image: "img/kalkulator.jpg",
         tags:["HTML","CSS", "JavaScript", "LocalStorage"],
-        links:"https://github.com/mmalikfahd/kalkulator-zakat-emas.git",
+        link:"https://github.com/mmalikfahd/kalkulator-zakat-emas.git",
     },
     {
     title: "Lampu Merah",
     description: "Simulasi lampu lalu lintas interaktif yang membantu pengguna memahami alur pergantian warna lampu, waktu setiap warna, dan fungsi lampu lalu lintas.",
     image: "img/lampu.jpg",
     tags: ["HTML", "CSS", "JavaScript", "LocalStorage"],
-    link: "https://github.com/mahirdev/belajar-javascript/zakat-emas",
+    link: "https://github.com/mmalikfahd/kalkulator-zakat-emas/tree/main/trafic-light",
   },
    {
-    title: "Portofolio",
-    description: "Website portofolio personal yang menampilkan berbagai project dan kemampuan sebagai web developer. Menggunakan desain minimalis, tata letak responsif, dan interaksi smooth.",
-    image: "img/coding.jpg",
+    title: "English Project",
+    description: "Project bhs inggris ( Short Movie, Poster, Mind Map ) untuk tugas sekolah yang menampilkan kreativitas dalam penggunaan bahasa Inggris.",
+    image: "img/english.jpg",
     tags: ["HTML", "CSS", "JavaScript", "LocalStorage"],
-    link: "https://www.figma.com/design/Ky9nOLYOFp8DaIkxrtlemG/work-malik?node-id=282-15&t=P5YR5ctE6Q9r60xO-0",
+    link: "https://drive.google.com/drive/folders/1Hk3aofFSfnyrEv6EvJWur4lo9sjh1DMV",
   },
    {
          title: "Kalkulator",
@@ -76,13 +76,13 @@ for (let i = 0;i <project.length; i++){
     card.appendChild(imglink)
 
 };
-
+ 
 
 
 // mode dark and light
 
-     // Initialize feather icons
-        feather.replace();  
+// Initialize feather icons
+feather.replace();  
 
 const themekey = "theme"
 let body = document.body;
@@ -114,3 +114,19 @@ if (mode === "light"){
 } else {
     setMode("dark");
 };
+
+
+// Hamburger menu
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("nav-menu");
+
+hamburger.addEventListener("click", () => {
+  navMenu.classList.toggle("active");
+
+  // Ganti icon menu ↔ x
+  hamburger.innerHTML = navMenu.classList.contains("active")
+    ? '<i data-feather="x"></i>'
+    : '<i data-feather="menu"></i>';
+
+  feather.replace();
+});

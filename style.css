@@ -49,7 +49,6 @@ span {
     align-items: center;
 }
 
-
 .teks {
     font-weight: 700;
     font-size: 2rem;
@@ -83,7 +82,8 @@ span {
     flex-direction: column;
     align-items: center;
      padding: 50px;
-     margin: 11rem 7% 3rem;
+     margin: 11rem 
+      3rem;
 }
 
 .hero-section h2 {
@@ -122,7 +122,8 @@ span {
     font-weight: 700;
 }
 
-.hero-teks h2 {
+.hero-teks h2,
+.skills h2 {
     font-size: 1.8rem;
     margin-bottom: 10px;
 }
@@ -140,6 +141,12 @@ span {
     border-radius: 50%;    
     margin-left: 50px;      
     box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
 }
 
 .about .container .icons {
@@ -158,6 +165,47 @@ span {
 .about .container .icons a:hover {
     color: var(--primary);
 }
+
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.skills-card {
+    color: #fff;
+    box-shadow: 9px 7px 25px 2px rgba(2,2,2,0.46);
+    padding: 20px;
+    border-radius: 12px;
+    background: #111;
+    border: 1px solid #222;
+    transition: 0.2s;
+}
+
+ .skills-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(255,255,255,0.05);
+    border-color: var(--primary);
+}
+
+.skills-card i{
+  font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.skills-card h3 {
+    font-size: 15px;
+}
+
+.skills-card p {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* project */
 
 .projects {
     display: flex;
@@ -262,11 +310,22 @@ footer {
     justify-content: center; 
     background-color: #111;
     padding: 30px;
+    border: 1px solid #513c28;
+    
 }
 
 footer p {
     font-size: 15px;
     font-weight: 100;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
 }
 
 
@@ -319,8 +378,16 @@ body.light main .about .container .icons a:hover {
     color: var(--title-blue);
 }
 
+body.light .hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: black;
+  cursor: pointer;
+}
+
 body.light .card,
-body.light .card1,
+body.light .skills-card,
 body.light footer {
     background-color: #fff;
     color: #111;
@@ -328,8 +395,12 @@ body.light footer {
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
 }
 
+body.light .skills-card i {
+    color: var(--title-blue);
+}
+
 body.light .card:hover,
-body.light .card1:hover {
+body.light .skills-card:hover {
     box-shadow: 3px 4px 11px 0px rgba(73,70,70,0.75);
 }
 
@@ -351,29 +422,98 @@ body.light .about .container img {
     color: #fff;
 }
 
-    #theme-toggle-checkbox {
+ #theme-toggle-checkbox {
             display: none;
         }
 
-        .theme-toggle-label {
+ .theme-toggle-label {
             cursor: pointer;
             display: inline-flex;
             align-items: center;
-        }
+     }
 
-        /* Sun icon - default visible */
-        .theme-toggle-label .sun-icon {
-            display: inline;
-        }
+ /* Sun icon - default visible */
+     .theme-toggle-label .sun-icon {
+       display: inline;
+     }
+     
+ /* Moon icon - hidden by default */
+     .theme-toggle-label .moon-icon {
+      display: none;
+      }
 
-        /* Moon icon - hidden by default */
-        .theme-toggle-label .moon-icon {
-            display: none;
-        }
+     body.light .theme-toggle-label .sun-icon {
+       display: none;
+             }       
 
-        body.light .theme-toggle-label .sun-icon {
-                    display: none;
-                }        
-        body.light .theme-toggle-label .moon-icon {
-                    display: inline;
-                }
+     body.light .theme-toggle-label .moon-icon {
+        display: inline;
+    }
+
+ 
+
+ /* mediaquery */   
+
+@media (max-width: 900px) {
+  .about .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .project-list {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .hamburger {
+    display: block;
+    z-index: 1000;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: rgba(1,1,1,0.95);
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    padding: 20px 0;
+    border-top: 1px solid #513c28;
+  }
+
+  .main-nav.active {
+    display: flex;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .main-nav ul li {
+    text-align: center;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .hero-section h2 {
+    font-size: 40px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-list {
+    grid-template-columns: 1fr;
+  }
+    /* LIGHT MODE MOBILE */
+  
+body.light .main-nav {
+  background: rgba(255,255,255,0.95);
+} 
+}  
