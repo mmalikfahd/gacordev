@@ -3,42 +3,42 @@
 const project = [
     {
         title:"Kalkulator Zakat Emas",
-        description:"Aplikasi web interaktif untuk menghitung zakat emas secara cepat dan akurat. Dilengkapi dengan fitur riwayat perhitungan yang tersimpan menggunakan localStorage.",
+        description:"An interactive web app to calculate gold zakat quickly and accurately. It includes a calculation history saved using localStorage.",
         image: "img/kalkulator.jpg",
         tags:["HTML","CSS", "JavaScript", "LocalStorage"],
         link:"https://github.com/mmalikfahd/kalkulator-zakat-emas.git",
     },
     {
     title: "Lampu Merah",
-    description: "Simulasi lampu lalu lintas interaktif yang membantu pengguna memahami alur pergantian warna lampu, waktu setiap warna, dan fungsi lampu lalu lintas.",
+    description: "An interactive traffic light simulation that helps users understand how the lights change, the time for each color, and the function of traffic lights.",
     image: "img/lampu.jpg",
     tags: ["HTML", "CSS", "JavaScript", "LocalStorage"],
     link: "https://github.com/mmalikfahd/kalkulator-zakat-emas/tree/main/trafic-light",
   },
    {
     title: "English Project",
-    description: "Project bhs inggris ( Short Movie, Poster, Mind Map ) untuk tugas sekolah yang menampilkan kreativitas dalam penggunaan bahasa Inggris.",
+    description: "An English project (short movie, poster, and mind map) for school tasks that shows creativity in using English.",
     image: "img/english.jpg",
     tags: ["HTML", "CSS", "JavaScript", "LocalStorage"],
     link: "https://drive.google.com/drive/folders/1Hk3aofFSfnyrEv6EvJWur4lo9sjh1DMV",
   },
    {
          title: "Kalkulator",
-        description: "Aplikasi web sederhana untuk menghitung angka dengan cepat dan akurat. Cocok untuk latihan JavaScript dan manipulasi DOM.",
+        description: "A simple web app to calculate numbers quickly and correctly. Good for practicing JavaScript and DOM use.",
         image: "img/calaculatornonzakat.jpg",
         tags: ["HTML", "CSS", "JavaScript", "LocalStorage"],
         link: "https://github.com/mmalikfahd/kalkulator-zakat-emas.git",
     },
     {
         title: "Youtube",
-        description: "Akun YouTube saya yang berisi proyek sekolah, tutorial, dan konten kreatif untuk belajar pengembangan web.",
+        description: "My YouTube account that contains school projects, tutorials, and creative content for learning web development.",
         image: "img/yt2.jpg",
         tags: ["HTML", "CSS", "JavaScript"],
         link: "https://github.com/mahirdev/belajar-javascript/zakat-emas",
     },
     {
         title: "Diniyah",
-        description: "Berbagai proyek untuk tugas Diniyah, menampilkan tugas dan materi edukatif secara terstruktur.",
+        description: "Various projects for Diniyah tasks, showing assignments and learning materials in a clear and organized way..",
         image: "img/deen.jpg",
         tags: ["HTML", "CSS", "JavaScript"],
         link: "https://drive.google.com/drive/folders/1TYh3-5PLHGJRODPWqCFByFdHq0UnVmPg",
@@ -130,3 +130,4 @@ hamburger.addEventListener("click", () => {
 
   feather.replace();
 });
+
